@@ -1,0 +1,15 @@
+[project]
+name = "notes-manager-mcp"
+version = "0.1.0"
+description = "Local Notes Manager MCP server built with FastMCP."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=4.2.11",
+    "mcp[cli]>=2.4.1",
+]
+
+# This is an application, not a distributable library.
+# Its modules live at the project root (server.py, tools/, services/, utils/).
+[tool.uv]
+package = false
